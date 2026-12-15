@@ -285,3 +285,221 @@
     aspect-ratio: 695 / 406;
   }
 }
+
+.home-main {
+  --home-espresso: #22140e;
+  --home-ink: #2a180f;
+  --home-ivory: #f7eee2;
+  --home-linen: #efe1d0;
+  --home-muted: #634c3f;
+  --home-rule: #65453836;
+  --home-gutter: clamp(24px, 6vw, 110px);
+  --home-section-space: clamp(52px, 7vw, 108px);
+}
+
+.home-ritual {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  background: var(--home-espresso);
+}
+
+.home-ritual-copy {
+  padding: var(--home-section-space) var(--home-gutter);
+}
+
+.home-ritual-copy .ritual-description {
+  max-width: 34ch;
+  margin-top: 20px;
+  color: #e6d4c3;
+  font-size: clamp(17px, 1.65vw, 25px);
+  line-height: 1.45;
+}
+
+.home-ritual figure {
+  align-self: stretch;
+  min-height: 0;
+  margin: 0;
+  aspect-ratio: 6 / 5;
+}
+
+.home-ritual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 64%;
+}
+
+.home-main > :is(.section, .offer-section, .faq-section, .effects-band) {
+  padding: var(--home-section-space) var(--home-gutter);
+}
+
+.home-main > :is(.section, .offer-section, .faq-section) {
+  border-top: 1px solid var(--home-rule);
+  background: var(--home-ivory);
+  color: var(--home-ink);
+}
+
+.home-main > :is(.offer-section, .coffee-map, .guides-section) {
+  background: var(--home-linen);
+}
+
+.home-main :is(.home-ritual, .section, .offer-section, .faq-section, .effects-band) h2 {
+  font-size: clamp(35px, 4.7vw, 76px);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+  overflow-wrap: normal;
+}
+
+.home-main > :is(.difference-section, .offer-section, .coffee-map, .split-actions) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(34px, 6.5vw, 108px);
+}
+
+.home-main :is(.section, .offer-section, .faq-section) :is(.eyebrow, .action-card span) {
+  color: var(--red);
+}
+
+.home-main :is(.section, .offer-section, .faq-section) p:not(.eyebrow) {
+  color: var(--home-muted);
+}
+
+.home-main :is(.section, .offer-section, .faq-section) :focus-visible {
+  outline-color: var(--red);
+}
+
+.home-main :is(.section, .offer-section) figure {
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+}
+
+.home-main .map-card {
+  background: #fff7ec;
+}
+
+.home-main :is(.section, .offer-section) .button.red {
+  width: fit-content;
+  min-height: 52px;
+  padding-inline: clamp(20px, 2.4vw, 34px);
+  border-radius: 5px;
+  color: var(--white);
+  font: 400 clamp(18px, 1.65vw, 24px)/1.2 var(--serif);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.home-main .offer-section h2,
+.home-main .offer-section .offer-price {
+  color: var(--home-ink);
+}
+
+.home-main .offer-section .offer-price strong {
+  font-family: var(--serif);
+  font-weight: 400;
+}
+
+.home-main .offer-points {
+  gap: 8px 18px;
+  padding-block: 14px;
+  border-block: 1px solid var(--home-rule);
+}
+
+.home-main .offer-points span {
+  padding: 0;
+  border: 0;
+  color: var(--home-muted);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.home-main .offer-points + .button {
+  margin-top: 20px;
+}
+
+.home-main .offer-section figure {
+  min-height: auto;
+  padding: 0;
+  background: #e7ded2;
+}
+
+.home-main .offer-section figure img {
+  width: auto;
+  max-width: 100%;
+  max-height: 570px;
+}
+
+.home-main .effects-band {
+  background: var(--home-espresso);
+}
+
+.home-main :is(.definition-grid article, .faq-list details, .action-card) {
+  padding: 20px 0;
+  border: 0;
+  border-top: 1px solid var(--home-rule);
+  background: transparent;
+}
+
+.home-main .action-card:hover {
+  border-color: var(--red);
+}
+
+.home-main .effect-grid article {
+  padding: 20px 0;
+  border: 0;
+  border-top: 1px solid var(--line-dark);
+  background: transparent;
+}
+
+.home-main .manifesto-strip {
+  padding: clamp(26px, 3.75vw, 60px) var(--home-gutter);
+  border-bottom: 0;
+  background: var(--home-linen);
+  color: var(--home-ink);
+}
+
+.home-main .manifesto-strip article {
+  min-height: auto;
+  padding: 20px clamp(18px, 3vw, 48px);
+  border-color: var(--home-rule);
+}
+
+.home-main .manifesto-strip article:first-child {
+  padding-left: 0;
+}
+
+.home-main .manifesto-strip article:last-child {
+  padding-right: 0;
+  border-bottom: 0;
+}
+
+.home-main .manifesto-strip p {
+  color: var(--home-muted);
+}
+
+.home-main .faq-list {
+  gap: 0;
+  border-bottom: 1px solid var(--home-rule);
+}
+
+.home-main + .site-footer {
+  background: #100b08;
+}
+
+@media (max-width: 900px) {
+  .home-ritual,
+  .home-main > :is(.difference-section, .offer-section, .coffee-map, .split-actions, .effects-band) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-ritual figure {
+    aspect-ratio: 5 / 4;
+  }
+
+  .home-main .manifesto-strip article {
+    padding-inline: 0;
+  }
+}

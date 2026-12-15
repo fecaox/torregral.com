@@ -33,7 +33,7 @@
     <link rel="alternate" hreflang="x-default" href="https://www.torregral.com/" />
     <link rel="icon" type="image/png" href="../assets/images/logo-cafe-integral.png" />
     <link rel="stylesheet" href="../styles.css" />
-    <link rel="stylesheet" href="../home.css" />
+    <link rel="stylesheet" href="../home.css?v=2" />
   </head>
   <body>
     <header class="site-header home-header">
@@ -60,7 +60,7 @@
       </div>
     </header>
 
-    <main id="top">
+    <main class="home-main" id="top">
       <section class="home-hero" id="accueil" aria-labelledby="home-title">
         <div class="home-hero-copy">
           <h1 id="home-title">El placer del café.<br />La mente clara.</h1>
@@ -96,37 +96,29 @@
         </picture>
       </section>
 
-      <section class="manifesto-strip" aria-label="Promesa Torrégral">
-        <article>
-          <span>01</span>
-          <h2>El café clásico estimula.</h2>
-          <p>Pero a menudo deja una energía inestable: pico, agitación y después caída.</p>
-        </article>
-        <article>
-          <span>02</span>
-          <h2>El tostado simplifica.</h2>
-          <p>Revela el sabor, pero hace desaparecer parte de la riqueza natural del fruto.</p>
-        </article>
-        <article>
-          <span>03</span>
-          <h2>Torrégral reequilibra.</h2>
-          <p>El placer del café, con una visión más completa de la cereza de café.</p>
-        </article>
+      <section class="home-ritual" id="rituel" aria-labelledby="ritual-title">
+        <div class="home-ritual-copy">
+          <p class="eyebrow">El ritual</p>
+          <h2 id="ritual-title">Un momento para el café.</h2>
+          <p class="ritual-description">Prepara Torrégral como tu café habitual, con un filtro o una cafetera de émbolo.</p>
+        </div>
+        <figure>
+          <img
+            src="../assets/images/accueil-rituel.webp"
+            alt="Café servido en una taza de cerámica color marfil"
+            width="1040"
+            height="1300"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
       </section>
 
       <section class="section difference-section" id="difference">
         <div class="section-copy">
           <p class="eyebrow">La diferencia</p>
-          <h2>¿Y si el problema no fuera el café, sino lo que hemos hecho con él?</h2>
-          <p>
-            El café tostado moderno es incompleto. Desde hace siglos, concentramos la experiencia
-            en el grano tostado: sabor, cafeína, estimulación inmediata.
-          </p>
-          <p>
-            Torrégral reintegra una lectura más amplia del fruto: la cereza de café, su piel,
-            su pulpa, sus polifenoles, sus antioxidantes y sus compuestos vegetales.
-            El café se convierte en un momento de discernimiento, no en una muleta automática.
-          </p>
+          <h2>El grano y el fruto, en la misma taza.</h2>
+          <p>Torrégral combina arábica tostado, cáscara y cerezas de café enteras y secas. Tres ingredientes procedentes del mismo fruto.</p>
           <div class="button-row">
             <a class="button red" href="https://buy.stripe.com/00w8wPg20aWQcMu39Q8k80c">Probar Torrégral</a>
             <a class="text-link" href="https://cafeintegral.fr">Descubrir Café Intégral</a>
@@ -137,6 +129,33 @@
             src="../assets/images/schema-cerise-cafe.jpg"
             alt="Esquema de la cereza de café con café verde, café tostado y cáscara"
             width="1536"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+      </section>
+
+      <section class="offer-section" id="commander">
+        <div class="offer-copy">
+          <p class="eyebrow">Torrégral</p>
+          <h2>Cada taza contiene algo excepcional.</h2>
+          <p>
+            Torrégral está enriquecido con Café Intégral, una materia prima rara elaborada a partir
+            de la cereza entera del cafeto. Esta composición es lo que le da su singularidad.
+          </p>
+          <div class="offer-points" aria-label="Detalles del producto">
+            <span>100% café</span>
+            <span>Sin hongos</span>
+            <span>Preparación clásica</span>
+          </div>
+          <a class="button red" href="https://buy.stripe.com/00w8wPg20aWQcMu39Q8k80c">Comprar Torrégral</a>
+        </div>
+        <figure>
+          <img
+            src="../assets/images/paquet-torregal.jpg"
+            alt="Packaging Torrégral negro mate"
+            width="900"
             height="1024"
             loading="lazy"
             decoding="async"
@@ -171,6 +190,21 @@
             <p>Respeto por el fruto entero. Respeto por el cuerpo. Respeto por tu energía.</p>
           </article>
         </div>
+      </section>
+
+      <section class="manifesto-strip" aria-label="Promesa Torrégral">
+        <article>
+          <h2>El café clásico estimula.</h2>
+          <p>Pero a menudo deja una energía inestable: pico, agitación y después caída.</p>
+        </article>
+        <article>
+          <h2>El tostado simplifica.</h2>
+          <p>Revela el sabor, pero hace desaparecer parte de la riqueza natural del fruto.</p>
+        </article>
+        <article>
+          <h2>Torrégral reequilibra.</h2>
+          <p>El placer del café, con una visión más completa de la cereza de café.</p>
+        </article>
       </section>
 
       <section class="section visual-proof">
@@ -225,21 +259,6 @@
         </div>
       </section>
 
-      <section class="image-break ritual-break" id="rituel">
-        <img
-          src="../assets/images/femme-boit-torregal.jpg"
-          alt="Una mujer bebe una taza de Torrégral"
-          width="1536"
-          height="1024"
-          loading="lazy"
-          decoding="async"
-        />
-        <div>
-          <p class="eyebrow">Tu ritual diario</p>
-          <h2>Un café para ralentizar la agitación, no para ocultarla.</h2>
-        </div>
-      </section>
-
       <section class="section split-actions">
         <div>
           <p class="eyebrow">Elegir el ángulo correcto</p>
@@ -254,9 +273,9 @@
             <span>Trabajo y focus</span>
             <strong>Para las mentes que quieren pasar a la acción.</strong>
           </a>
-          <a class="action-card" href="#difference">
+          <a class="action-card" href="#rituel">
             <span>Ritual diario</span>
-            <strong>El Café Integral que conserva el sabor del café.</strong>
+            <strong>Cómo preparar Torrégral</strong>
           </a>
         </div>
       </section>
@@ -300,33 +319,6 @@
         </div>
       </section>
 
-      <section class="offer-section" id="commander">
-        <div class="offer-copy">
-          <p class="eyebrow">Torrégral</p>
-          <h2>Cada taza contiene algo excepcional.</h2>
-          <p>
-            Torrégral está enriquecido con Café Intégral, una materia prima rara elaborada a partir
-            de la cereza entera del cafeto. Esta composición es lo que le da su singularidad.
-          </p>
-          <div class="offer-points" aria-label="Repères achat">
-            <span>100% café</span>
-            <span>Sin hongos</span>
-            <span>Preparación clásica</span>
-          </div>
-          <a class="button red" href="https://buy.stripe.com/00w8wPg20aWQcMu39Q8k80c">Comprar Torrégral</a>
-        </div>
-        <figure>
-          <img
-            src="../assets/images/paquet-torregal.jpg"
-            alt="Packaging Torrégral negro mate"
-            width="900"
-            height="1024"
-            loading="lazy"
-            decoding="async"
-          />
-        </figure>
-      </section>
-
       <section class="faq-section" id="faq">
         <div class="section-head">
           <div>
@@ -362,7 +354,6 @@
     <footer class="site-footer">
       <div>
         <strong>Torrégral</strong>
-        <span>¿Y si el problema no fuera el café?</span>
         <p class="legal-note">
           La información de este sitio se ofrece con fines informativos. Torrégral no sustituye un consejo médico
           y no constituye un tratamiento.

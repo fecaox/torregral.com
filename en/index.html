@@ -33,7 +33,7 @@
     <link rel="alternate" hreflang="x-default" href="https://www.torregral.com/" />
     <link rel="icon" type="image/png" href="../assets/images/logo-cafe-integral.png" />
     <link rel="stylesheet" href="../styles.css" />
-    <link rel="stylesheet" href="../home.css" />
+    <link rel="stylesheet" href="../home.css?v=2" />
   </head>
   <body>
     <header class="site-header home-header">
@@ -60,7 +60,7 @@
       </div>
     </header>
 
-    <main id="top">
+    <main class="home-main" id="top">
       <section class="home-hero" id="accueil" aria-labelledby="home-title">
         <div class="home-hero-copy">
           <h1 id="home-title">The pleasure of coffee.<br />A clear mind.</h1>
@@ -96,37 +96,29 @@
         </picture>
       </section>
 
-      <section class="manifesto-strip" aria-label="Torrégral promise">
-        <article>
-          <span>01</span>
-          <h2>Classic coffee stimulates.</h2>
-          <p>But it often leaves unstable energy behind: a spike, agitation, then a crash.</p>
-        </article>
-        <article>
-          <span>02</span>
-          <h2>Roasting simplifies.</h2>
-          <p>It reveals taste, but removes part of the fruit's natural richness.</p>
-        </article>
-        <article>
-          <span>03</span>
-          <h2>Torrégral rebalances.</h2>
-          <p>The pleasure of coffee, with a more complete approach to the coffee cherry.</p>
-        </article>
+      <section class="home-ritual" id="rituel" aria-labelledby="ritual-title">
+        <div class="home-ritual-copy">
+          <p class="eyebrow">The ritual</p>
+          <h2 id="ritual-title">A moment for coffee.</h2>
+          <p class="ritual-description">Brew Torrégral like your usual coffee, with a filter or a French press.</p>
+        </div>
+        <figure>
+          <img
+            src="../assets/images/accueil-rituel.webp"
+            alt="Coffee being poured into an ivory ceramic cup"
+            width="1040"
+            height="1300"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
       </section>
 
       <section class="section difference-section" id="difference">
         <div class="section-copy">
           <p class="eyebrow">The difference</p>
-          <h2>What if the problem wasn't coffee, but what we did to it?</h2>
-          <p>
-            Modern roasted coffee is incomplete. For centuries, the experience has been focused
-            on the roasted bean: taste, caffeine, immediate stimulation.
-          </p>
-          <p>
-            Torrégral brings back a broader reading of the fruit: the coffee cherry, its skin,
-            pulp, polyphenols, antioxidants and plant compounds.
-            Coffee becomes a moment of discernment, not an automatic crutch.
-          </p>
+          <h2>The bean and the fruit, in one cup.</h2>
+          <p>Torrégral blends roasted Arabica, cascara and dried whole coffee cherries. Three ingredients from the same fruit.</p>
           <div class="button-row">
             <a class="button red" href="https://buy.stripe.com/00w8wPg20aWQcMu39Q8k80c">Try Torrégral</a>
             <a class="text-link" href="https://cafeintegral.fr">Discover Café Intégral</a>
@@ -137,6 +129,33 @@
             src="../assets/images/schema-cerise-cafe.jpg"
             alt="Diagram of the coffee cherry with green coffee, roasted coffee and cascara"
             width="1536"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+      </section>
+
+      <section class="offer-section" id="commander">
+        <div class="offer-copy">
+          <p class="eyebrow">Torrégral</p>
+          <h2>Every cup contains something exceptional.</h2>
+          <p>
+            Torrégral is enriched with Café Intégral, a rare ingredient made from the whole
+            coffee cherry. This composition is what makes it singular.
+          </p>
+          <div class="offer-points" aria-label="Product details">
+            <span>100% coffee</span>
+            <span>No mushrooms</span>
+            <span>Classic preparation</span>
+          </div>
+          <a class="button red" href="https://buy.stripe.com/00w8wPg20aWQcMu39Q8k80c">Order Torrégral</a>
+        </div>
+        <figure>
+          <img
+            src="../assets/images/paquet-torregal.jpg"
+            alt="Matte black Torrégral packaging"
+            width="900"
             height="1024"
             loading="lazy"
             decoding="async"
@@ -171,6 +190,21 @@
             <p>Respect for the whole fruit. Respect for the body. Respect for your energy.</p>
           </article>
         </div>
+      </section>
+
+      <section class="manifesto-strip" aria-label="Torrégral promise">
+        <article>
+          <h2>Classic coffee stimulates.</h2>
+          <p>But it often leaves unstable energy behind: a spike, agitation, then a crash.</p>
+        </article>
+        <article>
+          <h2>Roasting simplifies.</h2>
+          <p>It reveals taste, but removes part of the fruit's natural richness.</p>
+        </article>
+        <article>
+          <h2>Torrégral rebalances.</h2>
+          <p>The pleasure of coffee, with a more complete approach to the coffee cherry.</p>
+        </article>
       </section>
 
       <section class="section visual-proof">
@@ -225,21 +259,6 @@
         </div>
       </section>
 
-      <section class="image-break ritual-break" id="rituel">
-        <img
-          src="../assets/images/femme-boit-torregal.jpg"
-          alt="A woman drinks a cup of Torrégral"
-          width="1536"
-          height="1024"
-          loading="lazy"
-          decoding="async"
-        />
-        <div>
-          <p class="eyebrow">Your daily ritual</p>
-          <h2>A coffee to slow down agitation, not hide it.</h2>
-        </div>
-      </section>
-
       <section class="section split-actions">
         <div>
           <p class="eyebrow">Choose your angle</p>
@@ -254,9 +273,9 @@
             <span>Work & focus</span>
             <strong>For minds that want to move into action.</strong>
           </a>
-          <a class="action-card" href="#difference">
+          <a class="action-card" href="#rituel">
             <span>Daily ritual</span>
-            <strong>Integral Coffee with the familiar taste of coffee.</strong>
+            <strong>How to brew Torrégral</strong>
           </a>
         </div>
       </section>
@@ -300,33 +319,6 @@
         </div>
       </section>
 
-      <section class="offer-section" id="commander">
-        <div class="offer-copy">
-          <p class="eyebrow">Torrégral</p>
-          <h2>Every cup contains something exceptional.</h2>
-          <p>
-            Torrégral is enriched with Café Intégral, a rare ingredient made from the whole
-            coffee cherry. This composition is what makes it singular.
-          </p>
-          <div class="offer-points" aria-label="Repères achat">
-            <span>100% coffee</span>
-            <span>No mushrooms</span>
-            <span>Classic preparation</span>
-          </div>
-          <a class="button red" href="https://buy.stripe.com/00w8wPg20aWQcMu39Q8k80c">Order Torrégral</a>
-        </div>
-        <figure>
-          <img
-            src="../assets/images/paquet-torregal.jpg"
-            alt="Matte black Torrégral packaging"
-            width="900"
-            height="1024"
-            loading="lazy"
-            decoding="async"
-          />
-        </figure>
-      </section>
-
       <section class="faq-section" id="faq">
         <div class="section-head">
           <div>
@@ -362,7 +354,6 @@
     <footer class="site-footer">
       <div>
         <strong>Torrégral</strong>
-        <span>What if coffee wasn't the problem...</span>
         <p class="legal-note">
           The information on this site is provided for educational purposes. Torrégral does not replace medical advice
           and is not a treatment.
