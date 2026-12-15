@@ -32,8 +32,8 @@
     <link rel="alternate" hreflang="es" href="https://www.torregral.com/es/" />
     <link rel="alternate" hreflang="x-default" href="https://www.torregral.com/" />
     <link rel="icon" type="image/png" href="assets/images/logo-cafe-integral.png" />
-    <link rel="preload" as="image" href="assets/images/home-hero-tasse-paquet.jpg" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="home.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -76,64 +76,64 @@
     </script>
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header home-header">
       <a class="brand" href="#top" aria-label="Accueil Torrégral">
         <img class="brand-mark" src="assets/images/logo-cafe-integral.png" alt="" width="42" height="42" />
         <span class="brand-name">Torrégral</span>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" data-nav-toggle>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="home-navigation" data-nav-toggle>
         <span></span>
         <span></span>
       </button>
-      <nav class="main-nav" aria-label="Navigation principale" data-nav>
-        <a href="#difference">La différence</a>
-        <a href="#effets">Effets</a>
-        <a href="#cafe">Qu'est-ce qu'un café ?</a>
-        <a href="#guides">Guides</a>
-        <a href="ship/">Ship</a>
-        <a href="#commander">Commander</a>
+      <nav class="main-nav" aria-label="Navigation principale" id="home-navigation" data-nav>
+        <a href="#fruit">Le café</a>
+        <a href="#rituel">Le rituel</a>
+        <a href="https://cafeintegral.fr/histoire/" hreflang="fr">Notre histoire</a>
       </nav>
-      <a class="header-cta" href="https://buy.stripe.com/00w8wPg20aWQcMu39Q8k80c">Commander</a>
-      <nav class="language-switcher" aria-label="Choix de la langue">
-        <a href="./" aria-label="Version française" aria-current="page"><span class="flag flag-fr"></span></a>
-        <a href="en/" aria-label="English version"><span class="flag flag-en"></span></a>
-        <a href="es/" aria-label="Versión española"><span class="flag flag-es"></span></a>
-      </nav>
+      <div class="home-header-actions">
+        <nav class="language-switcher" aria-label="Choix de la langue">
+          <a href="./" aria-label="Version française" aria-current="page">FR</a>
+          <a href="en/" aria-label="English version">EN</a>
+          <a href="es/" aria-label="Versión española">ES</a>
+        </nav>
+        <a class="header-cta" href="https://buy.stripe.com/00w8wPg20aWQcMu39Q8k80c">Commander</a>
+      </div>
     </header>
 
     <main id="top">
-      <section class="hero home-hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Café premium nouvelle génération</p>
-          <h1>Et si le problème n'était pas le café…</h1>
-          <p class="lead">
-            Vous aimez le café. Mais quelque chose ne va pas: stimulation trop intense,
-            pics d'énergie suivis de chutes, nervosité diffuse, fatigue mentale paradoxale.
-          </p>
-          <p class="lead secondary-lead">
-            Torrégral n'est pas une alternative. Pas un substitut. Pas une boisson aux champignons
-            ni à la chicorée. C'est du café, simplement plus complet.
-          </p>
-          <div class="hero-actions">
-            <a class="button red" href="https://buy.stripe.com/00w8wPg20aWQcMu39Q8k80c">Commander Torrégral</a>
-            <a class="text-link light-link" href="#difference">Comprendre la différence</a>
-          </div>
-          <div class="hero-points" aria-label="Repères Torrégral">
-            <span>100% café</span>
-            <span>Goût familier</span>
-            <span>Énergie plus propre</span>
-          </div>
+      <section class="home-hero" id="accueil" aria-labelledby="home-title">
+        <div class="home-hero-copy">
+          <h1 id="home-title">Le plaisir du café.<br />L’esprit clair.</h1>
+          <p>Pour démarrer avec élan<br />et avancer à votre rythme.</p>
+          <a class="button red" href="https://buy.stripe.com/00w8wPg20aWQcMu39Q8k80c">Commander Torrégral</a>
         </div>
-        <figure class="hero-media cinematic-media">
+        <picture class="home-hero-photo">
+          <source media="(max-width: 900px)" srcset="assets/images/accueil-torregral-mobile.webp" width="780" height="613" />
           <img
-            src="assets/images/home-hero-tasse-paquet.jpg"
-            alt="Tasse de café avec un paquet Torrégral noir mat"
-            width="1536"
-            height="1024"
+            src="assets/images/accueil-torregral.webp"
+            alt="Sachet Torrégral noir mat et tasse de café sur une pierre sombre"
+            width="1448"
+            height="613"
             fetchpriority="high"
+          />
+        </picture>
+      </section>
+
+      <section class="home-fruit" id="fruit" aria-labelledby="fruit-title">
+        <div class="home-fruit-copy">
+          <h2 id="fruit-title">Tout commence par un fruit.</h2>
+          <p>La cerise du caféier donne à Torrégral sa singularité.</p>
+        </div>
+        <picture class="home-fruit-photo">
+          <source media="(max-width: 900px)" srcset="assets/images/accueil-cerise-mobile.webp" width="695" height="406" />
+          <img
+            src="assets/images/accueil-cerise.webp"
+            alt="Cerise de café ouverte sur ses deux grains"
+            width="1448"
+            height="406"
             decoding="async"
           />
-        </figure>
+        </picture>
       </section>
 
       <section class="manifesto-strip" aria-label="Promesse Torrégral">
@@ -265,7 +265,7 @@
         </div>
       </section>
 
-      <section class="image-break ritual-break">
+      <section class="image-break ritual-break" id="rituel">
         <img
           src="assets/images/femme-boit-torregal.jpg"
           alt="Une femme boit une tasse de Torrégral"
