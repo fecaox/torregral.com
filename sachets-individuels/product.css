@@ -142,6 +142,10 @@
   margin: 0;
 }
 
+.sachet-format-heading p {
+  color: inherit;
+}
+
 .sachet-format h2 {
   font: 400 clamp(1.3rem, 3vw, 1.65rem)/1.2 var(--serif);
 }
@@ -235,7 +239,7 @@
   color: var(--white);
 }
 
-.sachet-stock {
+.sachet-format-heading .sachet-stock {
   color: var(--muted);
   font-size: 0.875rem;
 }
@@ -298,9 +302,14 @@
   font: 400 clamp(1.3rem, 2.8vw, 2.3rem)/1.15 var(--serif);
 }
 
-.sachet-ritual > .sachet-photo img {
+.sachet-ritual > .sachet-photo {
   aspect-ratio: 5 / 4;
-  object-position: center 45%;
+}
+
+.sachet-ritual > .sachet-photo img {
+  width: 155%;
+  max-width: none;
+  transform: translate(-34%, -13%);
 }
 
 .sachet-steps {
