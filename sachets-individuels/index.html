@@ -3,18 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sachets individuels de café filtre | Torrégral</title>
-    <meta name="description" content="Découvrez les sachets individuels Torrégral à 1,50 € pièce. Chaque sachet contient une dosette-filtre à suspendre directement sur votre tasse." />
+    <title>Torrégral en sachets individuels | Café filtre à emporter</title>
+    <meta name="description" content="Le café filtre Torrégral à emporter. Une dosette de 11 g à suspendre sur votre tasse, à 1,50 € le sachet. Découvrez le mélange et sa préparation." />
     <link rel="canonical" href="https://www.torregral.com/sachets-individuels/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Sachets individuels de café filtre | Torrégral" />
-    <meta property="og:description" content="Une dosette-filtre par sachet, à 1,50 € pièce." />
+    <meta property="og:title" content="Torrégral en sachets individuels | Café filtre à emporter" />
+    <meta property="og:description" content="Une tasse, de l’eau chaude et une dosette-filtre Torrégral. Sachet individuel à 1,50 €." />
     <meta property="og:url" content="https://www.torregral.com/sachets-individuels/" />
-    <meta property="og:image" content="https://www.torregral.com/assets/images/sachet-individuel-torregral.webp" />
-    <meta property="og:image:alt" content="Sachet individuel Torrégral noir avec son logo rond" />
+    <meta property="og:image" content="https://www.torregral.com/assets/images/torregral-sachet-studio.webp" />
+    <meta property="og:image:alt" content="Sachet noir Torrégral et tasse de café sur une pierre claire" />
     <link rel="icon" type="image/png" href="../assets/images/logo-cafe-integral.png" />
     <link rel="stylesheet" href="../styles.css" />
-    <link rel="stylesheet" href="product.css" />
+    <link rel="stylesheet" href="product.css?v=2" />
     <script defer src="quantity.js"></script>
   </head>
   <body class="sachet-page">
@@ -23,50 +23,105 @@
         <img class="brand-mark" src="../assets/images/logo-cafe-integral.png" alt="" width="42" height="42" />
         <span class="brand-name">Torrégral</span>
       </a>
-      <a class="sachet-home" href="../">Retour à l’accueil</a>
+      <nav aria-label="Sur cette page">
+        <a href="#preparation">Préparation</a>
+        <a class="sachet-nav-order" href="#formats">Voir les formats</a>
+      </nav>
     </header>
 
     <main>
       <section class="sachet-product" aria-labelledby="titre-produit">
+        <div class="sachet-heading">
+          <p class="sachet-eyebrow">Torrégral en sachets individuels</p>
+          <h1 id="titre-produit">Le café filtre qui vous suit.</h1>
+          <p class="sachet-intro">Au bureau, en voyage ou sur un sentier, préparez votre Torrégral directement dans la tasse. Une dosette de 11&nbsp;g, un filtre déjà prêt et de l’eau chaude suffisent.</p>
+        </div>
+
         <figure class="sachet-photo">
-          <img src="../assets/images/sachet-individuel-torregral.webp"
-               alt="Sachet individuel Torrégral noir avec son logo rond"
-               width="900" height="1200" fetchpriority="high" />
+          <img src="../assets/images/torregral-sachet-studio.webp"
+               alt="Sachet noir Torrégral et tasse de café sur une pierre claire"
+               width="1080" height="1350" fetchpriority="high" />
         </figure>
 
-        <div class="sachet-details">
-          <h1 id="titre-produit">Torrégral en sachets individuels</h1>
-          <p class="sachet-intro">Un sachet, une tasse. Ouvrez la dosette, suspendez le filtre sur votre tasse et versez l’eau chaude.</p>
-
-          <div class="sachet-formats">
-            <section class="sachet-format" aria-labelledby="format-unitaire">
-              <div class="sachet-format-heading">
-                <h2 id="format-unitaire">À l’unité</h2>
-                <p><strong>1,50&nbsp;€</strong> par sachet</p>
-              </div>
-              <div class="sachet-selection" data-quantity hidden>
-                <div>
-                  <label for="quantite">Quantité</label>
-                  <div class="sachet-stepper">
-                    <button type="button" aria-label="Retirer un sachet" data-decrease disabled>−</button>
-                    <input type="number" id="quantite" min="1" step="1" value="1" inputmode="numeric" />
-                    <button type="button" aria-label="Ajouter un sachet" data-increase>+</button>
-                  </div>
-                </div>
-                <div class="sachet-total">
-                  <span id="libelle-total">Total</span>
-                  <output for="quantite" aria-labelledby="libelle-total" data-total>1,50&nbsp;€</output>
+        <div class="sachet-formats" id="formats">
+          <section class="sachet-format" aria-labelledby="format-unitaire">
+            <div class="sachet-format-heading">
+              <h2 id="format-unitaire">Sachet à l’unité</h2>
+              <p><strong>1,50&nbsp;€</strong> par sachet</p>
+            </div>
+            <div class="sachet-selection" data-quantity hidden>
+              <div>
+                <label for="quantite">Quantité</label>
+                <div class="sachet-stepper">
+                  <button type="button" aria-label="Retirer un sachet" data-decrease disabled>−</button>
+                  <input type="number" id="quantite" min="1" step="1" value="1" inputmode="numeric" />
+                  <button type="button" aria-label="Ajouter un sachet" data-increase>+</button>
                 </div>
               </div>
-              <p class="sachet-order-status">Commande en ligne à venir.</p>
-            </section>
-
-            <section class="sachet-format sachet-format-unavailable" aria-labelledby="format-boite">
-              <div class="sachet-format-heading">
-                <h2 id="format-boite">Boîte de 10</h2>
-                <p class="sachet-stock">Stock épuisé</p>
+              <div class="sachet-total">
+                <span id="libelle-total">Total</span>
+                <output for="quantite" aria-labelledby="libelle-total" data-total>1,50&nbsp;€</output>
               </div>
-            </section>
+            </div>
+            <p class="sachet-order-status">Commande en ligne à venir.</p>
+          </section>
+
+          <section class="sachet-format sachet-format-unavailable" aria-labelledby="format-boite">
+            <div class="sachet-format-heading">
+              <h2 id="format-boite">Boîte de 10</h2>
+              <p class="sachet-stock">Stock épuisé</p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="sachet-blend" aria-labelledby="titre-melange">
+        <div class="sachet-inner sachet-blend-layout">
+          <div>
+            <h2 id="titre-melange">Le goût du café, la cerise en plus.</h2>
+            <p>Le grain torréfié donne au Torrégral son goût de café. Le cascara et le Café Intégral apportent la pulpe et la peau du fruit dans la tasse.</p>
+          </div>
+          <dl class="sachet-ingredients">
+            <div><dt>Café torréfié</dt><dd>75&nbsp;%</dd></div>
+            <div><dt>Cascara</dt><dd>20&nbsp;%</dd></div>
+            <div><dt>Café Intégral</dt><dd>5&nbsp;%</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="sachet-inner sachet-ritual" id="preparation" aria-labelledby="titre-preparation">
+        <figure class="sachet-photo">
+          <img src="../assets/images/torregral-dosette-preparation.webp"
+               alt="Eau chaude versée sur le filtre suspendu à une tasse, en plein air"
+               width="800" height="1000" loading="lazy" decoding="async" />
+        </figure>
+        <div>
+          <h2 id="titre-preparation">Du sachet à la tasse.</h2>
+          <ol class="sachet-steps">
+            <li><strong>Ouvrez.</strong> Sortez la dosette du sachet et ouvrez le haut du filtre.</li>
+            <li><strong>Suspendez.</strong> Dépliez les ailettes et accrochez-les de chaque côté de la tasse.</li>
+            <li><strong>Versez.</strong> Ajoutez l’eau chaude progressivement, laissez le café s’écouler puis retirez le filtre.</li>
+          </ol>
+          <a class="sachet-inline-link" href="#formats">Revoir les formats et le prix&nbsp;↑</a>
+        </div>
+      </section>
+
+      <section class="sachet-faq" aria-labelledby="titre-faq">
+        <div class="sachet-inner sachet-faq-layout">
+          <h2 id="titre-faq">Questions fréquentes</h2>
+          <div>
+            <details>
+              <summary>Que contient un sachet individuel&nbsp;?</summary>
+              <p>Une dosette-filtre prête à suspendre, remplie de 11&nbsp;g de Torrégral pour préparer une tasse.</p>
+            </details>
+            <details>
+              <summary>Faut-il une cafetière&nbsp;?</summary>
+              <p>Une tasse et de l’eau chaude suffisent. Le filtre fourni repose sur les bords de la tasse grâce à ses deux ailettes.</p>
+            </details>
+            <details>
+              <summary>Torrégral contient-il de la caféine&nbsp;?</summary>
+              <p>Oui, le mélange contient du café torréfié et des ingrédients issus de la cerise de café.</p>
+            </details>
           </div>
         </div>
       </section>
