@@ -260,12 +260,6 @@
   letter-spacing: -0.035em;
 }
 
-.sachet-blend {
-  background: var(--paper);
-  color: var(--ink);
-}
-
-.sachet-blend-layout,
 .sachet-ritual,
 .sachet-faq-layout {
   display: grid;
@@ -274,32 +268,42 @@
   gap: clamp(28px, 7vw, 100px);
 }
 
-.sachet-blend p {
-  max-width: 43ch;
-  margin: 18px 0 0;
+.sachet-benefits {
+  background: var(--paper);
+  color: var(--ink);
 }
 
-.sachet-ingredients {
-  margin: 0;
+.sachet-benefit-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 24px clamp(20px, 3vw, 42px);
+  margin: clamp(26px, 4vw, 48px) 0 0;
+  padding: 0;
+  list-style: none;
 }
 
-.sachet-ingredients > div {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  padding-block: 13px;
-  gap: 12px;
-  border-bottom: 1px solid var(--line-light);
-}
-
-.sachet-ingredients > div:first-child {
+.sachet-benefit-list li {
   border-top: 1px solid var(--line-light);
+  padding-top: 20px;
 }
 
-.sachet-ingredients dd {
-  margin: 0;
+.sachet-benefit-list svg {
+  display: block;
+  width: 30px;
+  height: 30px;
+  margin-bottom: 14px;
   color: var(--red);
-  font: 400 clamp(1.3rem, 2.8vw, 2.3rem)/1.15 var(--serif);
+}
+
+.sachet-benefit-list h3 {
+  margin: 0;
+  font: 400 clamp(1.35rem, 2.4vw, 1.8rem)/1.12 var(--serif);
+}
+
+.sachet-benefit-list p {
+  margin: 10px 0 0;
+  color: #51463c;
+  font-size: 0.95rem;
 }
 
 .sachet-ritual > .sachet-photo {
@@ -382,7 +386,6 @@
     object-position: center 48%;
   }
 
-  .sachet-blend-layout,
   .sachet-ritual,
   .sachet-faq-layout {
     grid-template-columns: minmax(0, 1fr);
