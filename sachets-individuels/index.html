@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sachets individuels de café filtre | Torrégral</title>
+    <meta name="description" content="Découvrez les sachets individuels Torrégral à 1,50 € pièce. Chaque sachet contient une dosette-filtre à suspendre directement sur votre tasse." />
+    <link rel="canonical" href="https://www.torregral.com/sachets-individuels/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sachets individuels de café filtre | Torrégral" />
+    <meta property="og:description" content="Une dosette-filtre par sachet, à 1,50 € pièce." />
+    <meta property="og:url" content="https://www.torregral.com/sachets-individuels/" />
+    <meta property="og:image" content="https://www.torregral.com/assets/images/sachet-individuel-torregral.webp" />
+    <meta property="og:image:alt" content="Sachet individuel Torrégral noir avec son logo rond" />
+    <link rel="icon" type="image/png" href="../assets/images/logo-cafe-integral.png" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="product.css" />
+    <script defer src="quantity.js"></script>
+  </head>
+  <body class="sachet-page">
+    <header class="sachet-header">
+      <a class="brand" href="../" aria-label="Accueil Torrégral">
+        <img class="brand-mark" src="../assets/images/logo-cafe-integral.png" alt="" width="42" height="42" />
+        <span class="brand-name">Torrégral</span>
+      </a>
+      <a class="sachet-home" href="../">Retour à l’accueil</a>
+    </header>
+
+    <main>
+      <section class="sachet-product" aria-labelledby="titre-produit">
+        <figure class="sachet-photo">
+          <img src="../assets/images/sachet-individuel-torregral.webp"
+               alt="Sachet individuel Torrégral noir avec son logo rond"
+               width="900" height="1200" fetchpriority="high" />
+        </figure>
+
+        <div class="sachet-details">
+          <h1 id="titre-produit">Torrégral en sachets individuels</h1>
+          <p class="sachet-intro">Un sachet, une tasse. Ouvrez la dosette, suspendez le filtre sur votre tasse et versez l’eau chaude.</p>
+
+          <div class="sachet-formats">
+            <section class="sachet-format" aria-labelledby="format-unitaire">
+              <div class="sachet-format-heading">
+                <h2 id="format-unitaire">À l’unité</h2>
+                <p><strong>1,50&nbsp;€</strong> par sachet</p>
+              </div>
+              <div class="sachet-selection" data-quantity hidden>
+                <div>
+                  <label for="quantite">Quantité</label>
+                  <div class="sachet-stepper">
+                    <button type="button" aria-label="Retirer un sachet" data-decrease disabled>−</button>
+                    <input type="number" id="quantite" min="1" step="1" value="1" inputmode="numeric" />
+                    <button type="button" aria-label="Ajouter un sachet" data-increase>+</button>
+                  </div>
+                </div>
+                <div class="sachet-total">
+                  <span id="libelle-total">Total</span>
+                  <output for="quantite" aria-labelledby="libelle-total" data-total>1,50&nbsp;€</output>
+                </div>
+              </div>
+              <p class="sachet-order-status">Commande en ligne à venir.</p>
+            </section>
+
+            <section class="sachet-format sachet-format-unavailable" aria-labelledby="format-boite">
+              <div class="sachet-format-heading">
+                <h2 id="format-boite">Boîte de 10</h2>
+                <p class="sachet-stock">Stock épuisé</p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="sachet-footer">
+      <a href="../">Torrégral</a>
+      <a href="../conditions-de-retour/">Retours et remboursements</a>
+    </footer>
+  </body>
+</html>
