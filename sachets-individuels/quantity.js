@@ -3,7 +3,7 @@ const quantity = selection.querySelector("#quantite");
 const decrease = selection.querySelector("[data-decrease]");
 const increase = selection.querySelector("[data-increase]");
 const total = selection.querySelector("[data-total]");
-const unitPriceInCents = 150;
+const unitPriceInCents = 190;
 const maxQuantity = Math.floor(Number.MAX_SAFE_INTEGER / unitPriceInCents);
 const formatPrice = new Intl.NumberFormat("fr-FR", {
   style: "currency",
