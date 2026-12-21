@@ -123,8 +123,7 @@
   color: var(--ink);
 }
 
-.sachet-format-heading,
-.sachet-selection {
+.sachet-format-heading {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -145,85 +144,16 @@
   font: 400 clamp(1.3rem, 3vw, 1.65rem)/1.2 var(--serif);
 }
 
-.sachet-selection {
-  align-items: end;
+.sachet-order {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
   margin-top: 16px;
   padding-top: 14px;
   border-top: 1px solid var(--line-light);
 }
 
-.sachet-selection[hidden] {
-  display: none;
-}
-
-.sachet-selection label,
-.sachet-total span {
-  display: block;
-  margin-bottom: 4px;
-  font-size: 0.8rem;
-  font-weight: 700;
-}
-
-.sachet-stepper {
-  display: inline-flex;
-  border: 1px solid #827264;
-  border-radius: 4px;
-}
-
-.sachet-stepper button,
-.sachet-stepper input {
-  min-height: 44px;
-  border: 0;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  text-align: center;
-}
-
-.sachet-stepper button {
-  width: 44px;
-  font-size: 1.25rem;
-  cursor: pointer;
-}
-
-.sachet-stepper button:disabled {
-  color: #716459;
-  cursor: default;
-}
-
-.sachet-stepper button:hover:enabled {
-  background: var(--paper-deep);
-}
-
-.sachet-stepper input {
-  width: 4.25rem;
-  border-inline: 1px solid var(--line-light);
-  appearance: textfield;
-}
-
-.sachet-stepper input::-webkit-inner-spin-button,
-.sachet-stepper input::-webkit-outer-spin-button {
-  appearance: none;
-  margin: 0;
-}
-
-.sachet-stepper :focus-visible {
-  outline: 2px solid var(--red);
-  outline-offset: -2px;
-}
-
-.sachet-total {
-  text-align: right;
-}
-
-.sachet-total output {
-  font-size: 1.3rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-}
-
-.sachet-format .sachet-order-status {
-  margin-top: 14px;
+.sachet-order p {
   color: #645348;
   font-size: 0.875rem;
 }

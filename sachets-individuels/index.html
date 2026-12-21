@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Torrégral en sachets individuels | Café filtre à emporter</title>
-    <meta name="description" content="Le café filtre Torrégral à emporter. Une dosette de 11 g à suspendre sur votre tasse, à 1,90 € le sachet. Découvrez le mélange et sa préparation." />
+    <meta name="description" content="Le café filtre Torrégral à emporter. Une dosette de 11,5 g à suspendre sur votre tasse, à 1,90 € le sachet. Découvrez le mélange et sa préparation." />
     <link rel="canonical" href="https://www.torregral.com/sachets-individuels/" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Torrégral en sachets individuels | Café filtre à emporter" />
@@ -14,8 +14,7 @@
     <meta property="og:image:alt" content="Sachet noir Torrégral et tasse de café sur une pierre claire" />
     <link rel="icon" type="image/png" href="../assets/images/logo-cafe-integral.png" />
     <link rel="stylesheet" href="../styles.css" />
-    <link rel="stylesheet" href="product.css?v=6" />
-    <script defer src="quantity.js?v=2"></script>
+    <link rel="stylesheet" href="product.css?v=7" />
   </head>
   <body class="sachet-page">
     <header class="sachet-header">
@@ -48,21 +47,10 @@
               <h2 id="format-unitaire">Sachet à l’unité</h2>
               <p><strong>1,90&nbsp;€</strong> par sachet</p>
             </div>
-            <div class="sachet-selection" data-quantity hidden>
-              <div>
-                <label for="quantite">Quantité</label>
-                <div class="sachet-stepper">
-                  <button type="button" aria-label="Retirer un sachet" data-decrease disabled>−</button>
-                  <input type="number" id="quantite" min="1" step="1" value="1" inputmode="numeric" />
-                  <button type="button" aria-label="Ajouter un sachet" data-increase>+</button>
-                </div>
-              </div>
-              <div class="sachet-total">
-                <span id="libelle-total">Total</span>
-                <output for="quantite" aria-labelledby="libelle-total" data-total>1,90&nbsp;€</output>
-              </div>
+            <div class="sachet-order">
+              <a class="button red" href="https://buy.stripe.com/7sYfZhg206GAh2K7q68k80i" aria-describedby="livraison-sachets">Commander les sachets</a>
+              <p id="livraison-sachets">Choisissez votre quantité sur la page de paiement. Livraison en France à 4,99&nbsp;€ par commande.</p>
             </div>
-            <p class="sachet-order-status">Commande en ligne à venir.</p>
           </section>
 
           <section class="sachet-format sachet-format-alternate" aria-labelledby="format-125g">
@@ -134,7 +122,7 @@
           <div>
             <details>
               <summary>Que contient un sachet individuel&nbsp;?</summary>
-              <p>Une dosette-filtre prête à suspendre, remplie de 11&nbsp;g de Torrégral pour préparer une tasse.</p>
+              <p>Une dosette-filtre prête à suspendre, remplie de 11,5&nbsp;g de Torrégral pour préparer une tasse.</p>
             </details>
             <details>
               <summary>Faut-il une cafetière&nbsp;?</summary>
